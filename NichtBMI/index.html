@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="BMI.css">
+
+    <title>PAL Calculator</title>
+</head>
+
+<body>
+
+    <main class="container">
+
+        <header>
+            <h1>PAL Calculator</h1>
+            <p>Calculate your daily activity level</p>
+        </header>
+
+        <form method="post" action="BackEnd.php">
+            <!-- Basic Information -->
+            <section class="form-section">
+                <h2>Basic Data</h2>
+
+                <div class="form-group">
+                    <label for="gender">Gender</label>
+                    <select name="gender" id="gender">
+                        <option value="female">Female</option>
+                        <option value="male">Male</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="age">Age (Years)</label>
+                    <input type="number" name="age" id="age" min="1" max="120" placeholder="e.g. 25" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="weight">Weight (kg)</label>
+                    <input type="number" name="weight" id="weight" min="1" step="0.1" placeholder="e.g. 75" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="height">Height (cm)</label>
+                    <input type="number" name="height" id="height" min="1" placeholder="e.g. 180" required>
+                </div>
+
+            </section>
+
+            <!-- Daily Activity -->
+            <section class="form-section">
+
+                <h2>Daily Activity</h2>
+
+                <p class="description">
+                    Enter the number of hours you spend on each activity.
+                    All activities combined must add up to 24 hours.
+                </p>
+
+                <div class="form-group">
+                    <input type="number" name="resting" id="resting" min="0" max="24" step="0.5" placeholder="e.g. 1"
+                        required>
+                    <label for="resting">Resting while awake - lying down or reclining (1.2)</label>
+                </div>
+
+                <div class="form-group">
+                    <input type="number" name="sitting" id="sitting" min="0" max="24" step="0.5" placeholder="e.g. 6"
+                        required>
+                    <label for="sitting">Mostly sedentary - sitting at a desk or watching TV (1.5)</label>
+                </div>
+
+                <div class="form-group">
+                    <input type="number" name="lightActivity" id="lightActivity" min="0" max="24" step="0.5"
+                        placeholder="e.g. 2" required>
+                    <label for="lightActivity">Light activity - occasional walking and standing (1.7)</label>
+                </div>
+
+                <div class="form-group">
+                    <input type="number" name="moderateActivity" id="moderateActivity" min="0" max="24" step="0.5"
+                        placeholder="e.g. 3" required>
+                    <label for="moderateActivity">Moderate activity - frequent walking and standing (1.9)</label>
+                </div>
+
+                <div class="form-group">
+                    <input type="number" name="intenseActivity" id="intenseActivity" min="0" max="24" step="0.5"
+                        placeholder="e.g. 2" required>
+                    <label for="intenseActivity">Intense activity - physically demanding work or exercise (2.4)</label>
+                </div>
+
+                <div class="form-group">
+                    <input type="checkbox" name="looseWeight" id="looseWeight">
+                    <label for="intenseActivity">Do you want to loose weight?</label>
+                </div>
+
+            </section>
+
+            <!-- Submit -->
+            <input type="submit" value="Calculate PAL!">
+
+        </form>
+
+    </main>
+
+</body>
+
+</html>
