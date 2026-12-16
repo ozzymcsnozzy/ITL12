@@ -23,9 +23,9 @@ class RegisterController extends Controller
     public function index()
     {
         if (LoginModel::isUserLoggedIn()) {
-            Redirect::home();
-        } else {
             $this->View->render('register/index');
+        } else {
+            Redirect::home();
         }
     }
 
@@ -67,8 +67,8 @@ class RegisterController extends Controller
      * moment the end-user requests the <img .. >
      * Maybe refactor this sometime.
      */
-    public function showCaptcha()
-    {
-        CaptchaModel::generateAndShowCaptcha();
-    }
+    // public function showCaptcha()
+    // {
+    //     CaptchaModel::generateAndShowCaptcha();
+    // }
 }
