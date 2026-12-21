@@ -9,6 +9,12 @@
     <link rel="icon" href="data:;base64,=">
     <!-- CSS -->
     <link rel="stylesheet" href="<?php echo Config::get('URL'); ?>css/style.css" />
+
+    <?php if (isset($filename) && strpos($filename, 'admin') === 0): ?>
+        <!-- DataTables (admin pages only) -->
+        <link rel="stylesheet" href="https://cdn.datatables.net/3.1.8/css/dataTables.dataTables.min.css" />
+        <script src="https://cdn.datatables.net/3.1.8/js/dataTables.min.js"></script>
+    <?php endif; ?>
 </head>
 
 <body>
