@@ -42,11 +42,19 @@
                 } ?>>
                     <a href="<?php echo Config::get('URL'); ?>dashboard/index">Dashboard</a>
                 </li>
+
                 <li <?php if (View::checkForActiveController($filename, "note")) {
                     echo ' class="active" ';
                 } ?>>
                     <a href="<?php echo Config::get('URL'); ?>note/index">My Notes</a>
                 </li>
+
+                <li <?php if (View::checkForActiveController($filename, "Messages")) {
+                    echo ' class="active" ';
+                } ?>>
+                    <a href="<?php echo Config::get('URL'); ?>msg/index">My Messages</a>
+                </li>
+
             <?php } else { ?>
                 <!-- for not logged in users -->
                 <li <?php if (View::checkForActiveControllerAndAction($filename, "login/index")) {
@@ -98,7 +106,7 @@
                         </li>
                         <li <?php if (View::checkForActiveControllerAndAction($filename, "register/index")) {
                             echo ' class="active" ';
-                        } ?> >
+                        } ?>>
                             <a href="<?php echo Config::get('URL'); ?>register/index">Register</a>
                         </li>
                     </ul>

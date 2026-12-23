@@ -14,5 +14,12 @@
 
 class MessagesController extends Controller
 {
+    public function index()
+    {
+        $this->View->render('msg/index', array(
+            'msg' => MessagesModel::test()
+        ));
+    }
+
 
 }
