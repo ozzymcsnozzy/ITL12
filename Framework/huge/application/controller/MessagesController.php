@@ -5,10 +5,11 @@
 //when page opens -> Show all users
 //  SQL to check how many msg are unread 
 //  Where msg_reiver_ID = CurrentUserID AND msg_sender_ID = UserIDInTable
-//Display Chat msgs -> Where msg_receiver_ID = CurrentUserID AND msg_sender_ID = chatCLickerUserID
+//Display Chat msgs -> Where msg_receiver_ID = CurrentUserID AND msg_sender_ID = chatCLickerUserID AND VIVER VERSA
 //onclick of chat -> set all msg_read = 1 where msg_receiver_ID = CurentUserID
 //OnSend
-// CurrentUserID = msg_sender_ID; chatClickedUserID = msg_reciever_ID; txtInput = msg;
+//  CurrentUserID = msg_sender_ID; chatClickedUserID = msg_reciever_ID; txtInput = msg;
+//  Refresh page
 
 
 class MessagesController extends Controller
