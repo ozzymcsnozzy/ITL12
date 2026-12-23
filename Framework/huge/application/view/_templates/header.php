@@ -49,10 +49,10 @@
                     <a href="<?php echo Config::get('URL'); ?>note/index">My Notes</a>
                 </li>
 
-                <li <?php if (View::checkForActiveController($filename, "Messages")) {
+                <li <?php if (View::checkForActiveController($filename, "messages")) {
                     echo ' class="active" ';
                 } ?>>
-                    <a href="<?php echo Config::get('URL'); ?>msg/index">My Messages</a>
+                    <a href="<?php echo Config::get('URL'); ?>messages/index">My Messages</a>
                 </li>
 
             <?php } else { ?>

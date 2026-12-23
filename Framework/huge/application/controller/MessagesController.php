@@ -16,8 +16,8 @@ class MessagesController extends Controller
 {
     public function index()
     {
-        $this->View->render('msg/index', array(
-            'msg' => MessagesModel::test()
+        $this->View->render('messages/index', array(
+            'messages' => MessagesModel::test()
         ));
     }
 
